@@ -1,0 +1,3 @@
+I spent more time on this lab than I would have hoped. A lot of time went towards troubleshooting a Web01 Firewall / Gateway configuration. Establishing connection between both VYOS routers, both xubuntu's, and Web01 wasn't an issue. Port forwarding was also not an issue, though I had to triple check and doubt myself on both of those while troubleshooting what I thought was a router issue. 
+
+VRRP was easy enough once I understood how to work my way around the protocol (status, checking, testing). This lab was a great reminder that firewalls need to be configured and opened for http port 80! 
