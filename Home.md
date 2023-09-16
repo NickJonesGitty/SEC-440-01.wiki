@@ -13,3 +13,5 @@
 ### Reflection
 
 [Project 1 - Reflection](https://github.com/NickJonesGitty/SEC-440-01/wiki/Project-1-Reflection)
+
+* **Project 1 Video Demonstration Submitted to Canvas**
