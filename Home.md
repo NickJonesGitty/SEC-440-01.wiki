@@ -20,6 +20,8 @@ VYOS Configurations
 
 ### Pre-Action Plan
 
+[Plan](https://github.com/NickJonesGitty/SEC-440-01/wiki/Project-2-%E2%80%90-Pre%E2%80%90Action-Plan)
+
 ### VYOS01 Configuration
 
 ### VYOS02 Configuration
