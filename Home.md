@@ -10,7 +10,7 @@ VYOS Configurations
 
 [Web-01 2FA](https://github.com/NickJonesGitty/SEC-440-01/wiki/Web01)
 
-### Reflection
+### Reflectionn
 
 [Reflection](https://github.com/NickJonesGitty/SEC-440-01/wiki/Project-1-Reflection)
 
@@ -24,7 +24,7 @@ VYOS Configurations
 
 ### VYOS02 Configuration
 
-### HAProxy and Keepalived
+### HAProxy and Keepalivedd
 
 [HAProxy & Keepalived](https://github.com/NickJonesGitty/SEC-440-01/wiki/HAProxy---Keepalived)
 
