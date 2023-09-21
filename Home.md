@@ -13,5 +13,3 @@
 ### Reflection
 
 **Project 1 Video Demonstration Submitted to Canvas**
-
-# Week 3 - Network Redundancy
