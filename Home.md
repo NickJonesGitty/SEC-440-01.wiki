@@ -1,4 +1,4 @@
-Week 1-2 - Network Redundancy
+# Week 1-2 - Network Redundancy
 
 VYOS Configurations
 
