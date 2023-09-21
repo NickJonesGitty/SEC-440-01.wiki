@@ -6,10 +6,25 @@ VYOS Configurations
 
 [VYOS-02 Configuration](https://github.com/NickJonesGitty/SEC-440-01/blob/main/vyos02-config.txt)
 
-Web-01 2FA Configuration
+### Web-01 2FA Configuration
 
 [Web-01 2FA](https://github.com/NickJonesGitty/SEC-440-01/wiki/Web01)
+
+### Reflection
 
 [Reflection](https://github.com/NickJonesGitty/SEC-440-01/wiki/Project-1-Reflection)
 
 **Project 1 Video Demonstration Submitted to Canvas**
+
+# Week 3 - Web Redundancy
+
+### Pre-Action Plan
+
+### VYOS01 Configuration
+
+### VYOS02 Configuration
+
+### HAProxy and Keepalived
+
+
+
