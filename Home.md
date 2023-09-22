@@ -28,6 +28,8 @@
 
 ### VYOS02 Configuration
 
+[Vyos02 Configuration](https://github.com/NickJonesGitty/SEC-440-01/blob/main/Vyos02-Project2.txt)
+
 ### HAProxy and Keepalivedd
 
 [HAProxy & Keepalived](https://github.com/NickJonesGitty/SEC-440-01/wiki/HAProxy---Keepalived)
