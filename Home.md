@@ -1,3 +1,5 @@
+***
+
 # Week 1-2 - Network Redundancy
 
 ### VYOS Configurations
@@ -16,17 +18,17 @@
 
 **Project 1 Video Demonstration Submitted to Canvas**
 
+***
+
 # Week 3 - Web Redundancy
 
 ### Pre-Action Plan
 
 [Golden Plan](https://github.com/NickJonesGitty/SEC-440-01/wiki/Project-2-%E2%80%90-Pre%E2%80%90Action-Plan)
 
-### VYOS01 Configuration
+### VYOS Configurations
 
 [Vyos01 Configuration](https://github.com/NickJonesGitty/SEC-440-01/blob/main/Vyos01-Project2.txt)
-
-### VYOS02 Configuration
 
 [Vyos02 Configuration](https://github.com/NickJonesGitty/SEC-440-01/blob/main/Vyos02-Project2.txt)
 
@@ -38,3 +40,4 @@
 
 [Project 2 Reflection](https://github.com/NickJonesGitty/SEC-440-01/wiki/Reflection%E2%80%90Project2)
 
+***
