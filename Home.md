@@ -4,6 +4,8 @@
 
 [VYOS-01 Configuration](https://github.com/NickJonesGitty/SEC-440-01/blob/main/vyos01-config.txt)
 
+[Vyos01 Configuration](https://github.com/NickJonesGitty/SEC-440-01/blob/main/Vyos01-Project2.txt)
+
 [VYOS-02 Configuration](https://github.com/NickJonesGitty/SEC-440-01/blob/main/vyos02-config.txt)
 
 ### Web-01 2FA Configuration
