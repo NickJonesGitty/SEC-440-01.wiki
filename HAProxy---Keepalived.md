@@ -1,6 +1,9 @@
 ## Pre-Lab
 
 _Two Ubuntu systems are available_, allowing us to **set up a redundant load balancer pair**. Installed on both HA1 and HA2, its configuration involves editing the haproxy.cfg file and adding specific lines. This ensures a redundant load balancing setup.
+
+**Use the folloowing resource, or follow the steps below:** [HA - Keepalived]( https://www.redhat.com/sysadmin/keepalived-basics)
+
 ## HAProxy
 
 _i._ **Install HAProxy** on both **HA1 and HA2**. Update the installer if necessary to ensure **latest version**
@@ -73,5 +76,8 @@ vrrp_instance VI_1 {
        }
 }
 
+```
 
 _iii._ Start, Enable, and/or **Restart the Keepalived service**
+
+_This lab centers around implementing a high availability infrastructure using HAProxy for load balancing and Keepalived for IP failover management. Overall, the goal is to establish a robust high availability setup, ensuring effective load balancing and failover management in the event of system disruptions._
