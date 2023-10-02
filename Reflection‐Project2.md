@@ -1,1 +1,3 @@
-Project 2 Reflection: 
+This project wasn't bad, I had some hiccups with web server networking, but the bulk of HAProxy and Keepalived was pretty easy to understand once I read up on it a bit. One key takeaway is that HAProxy and Keepalived add a layer of redundancy to enhance system reliability and availability. It was simple to see how this project grows off of Project 1, and how web and proxy redundancy is just another piece to enhancing network availability.  
+
+One critical piece of information to remember for this lab is to re-configure network static routes, and gateways according to the newly configured balancers. Always configure/re-configure network routes when adding new machines/servers to the environment. 
