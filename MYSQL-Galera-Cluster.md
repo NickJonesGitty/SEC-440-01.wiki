@@ -42,10 +42,13 @@ innodb_autoinc_lock_mode = 2
 **Make sure bind-address is set to 0.0.0.0**
 - bind-address = 0.0.0.0
 
-# Optional Settings:
+## Optional Settings:
+
+```
 wsrep_provider_options = "gcache.size=300M;gcache.page_size=300M"
 wsrep_slave_threads = 4
 wsrep_sst_method = rsync
+```
 
 **Test the service:**
 
