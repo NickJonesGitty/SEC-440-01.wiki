@@ -1,6 +1,6 @@
 ***
 
-# Week 1-2 - Network Redundancy
+# Project 1 - Network Redundancy
 
 ### VYOS Configurations
 
@@ -20,7 +20,7 @@
 
 ***
 
-# Week 3 - Web Redundancy
+# Project 2 - Web Redundancy
 
 ### Pre-Action Plan
 
@@ -41,3 +41,5 @@
 [Project 2 Reflection](https://github.com/NickJonesGitty/SEC-440-01/wiki/Reflection%E2%80%90Project2)
 
 ***
+
+# Project 3 - Web 
