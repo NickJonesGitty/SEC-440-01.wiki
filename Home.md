@@ -44,7 +44,11 @@
 
 # Project 3 - Web Application and Database Redundancy 
 
+### Galera Cluster
+
 [MySQL Galera Cluster](https://github.com/NickJonesGitty/SEC-440-01/wiki/MYSQL-Galera-Cluster)
+
+### MySQL Apache Integration
 
 [Apache & MySQL Integration](https://github.com/NickJonesGitty/SEC-440-01/wiki/Apache-&-MySQL)
 
