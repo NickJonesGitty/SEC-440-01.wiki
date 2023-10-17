@@ -42,4 +42,6 @@
 
 ***
 
-# Project 3 - Web 
+# Project 3 - Web Application and Database Redundancy 
+
+[Apache & MySQL Integration](https://github.com/NickJonesGitty/SEC-440-01/wiki/Apache-&-MySQL)
