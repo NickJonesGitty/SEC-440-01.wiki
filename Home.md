@@ -52,3 +52,9 @@
 
 [Apache & MySQL Integration](https://github.com/NickJonesGitty/SEC-440-01/wiki/Apache-&-MySQL)
 
+***
+
+### Lab 7.1 - Wireguard VPN
+
+[Wireguard VPN](https://github.com/NickJonesGitty/SEC-440-01/wiki/Wireguard-VPN)
+
