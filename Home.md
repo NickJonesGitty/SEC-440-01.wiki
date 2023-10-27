@@ -58,3 +58,9 @@
 
 [Wireguard VPN](https://github.com/NickJonesGitty/SEC-440-01/wiki/Wireguard-VPN)
 
+***
+
+## Federated Identity Lab
+
+[Flask Integration - Ubuntu](https://github.com/NickJonesGitty/SEC-440-01/wiki/Flask-Integration-%E2%80%90-Ubuntu)
+
