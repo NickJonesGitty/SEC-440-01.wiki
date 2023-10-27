@@ -54,13 +54,23 @@
 
 ***
 
-### Lab 7.1 - Wireguard VPN
+# Lab 7.1 - Wireguard VPN
 
 [Wireguard VPN](https://github.com/NickJonesGitty/SEC-440-01/wiki/Wireguard-VPN)
 
 ***
 
-## Federated Identity Lab
+# Federated Identity Lab
+
+### Observing OAuth Process
+
+[OAuth & Federated Identity](https://github.com/NickJonesGitty/SEC-440-01/wiki/Federated-Identity-With-OAuth)
+
+### Integrating Flask Application
 
 [Flask Integration - Ubuntu](https://github.com/NickJonesGitty/SEC-440-01/wiki/Flask-Integration-%E2%80%90-Ubuntu)
+
+### Reflection
+
+fyj
 
