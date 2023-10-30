@@ -1,1 +1,1 @@
-hr
+I had no issues with the majority of this lab. I had some issues with the client secret not working as intended, but creating a new client secret with the same ID was easy enough. I ended up attempting to restructure for GitHub pushing but messed some things up and needed to reinstall dependencies for some reason. Github should be structured, but I have to fix an error in my file structuring that wouldn't let me get the last deliverable.  
