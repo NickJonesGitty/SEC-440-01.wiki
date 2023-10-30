@@ -1,5 +1,16 @@
 ## Pre-Lab
 
+- Create an OAuth “test” app on Github
+
+- Configure a Flask webapp on xubuntu-wan that uses the Github OAuth “Test” app
+
+- Monitor the OAuth process using Firefox Developer mode
+
+- Create an OAuth “prod” app on Github
+
+- Clone and update the Flask app to an AWS EC2 instance - and configure to use the OAuth “Prod” app
+
+
 ### Create an OAuth Application in Github
 
 - **GitHub -> Settings  ->Developer Settings**
